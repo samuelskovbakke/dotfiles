@@ -2,7 +2,7 @@
     "AutoStart": {
         "client": "localhost:6742",
         "custom": "",
-        "enabled": true,
+        "enabled": false,
         "host": "0.0.0.0",
         "port": "",
         "profile": "samuel",
@@ -12,7 +12,8 @@
         "setprofile": true,
         "setserver": false,
         "setserverhost": false,
-        "setserverport": false
+        "setserverport": false,
+        "start_minimized": true
     },
     "CorsairDominatorSettings": {
         "model": "CMT"
@@ -2459,8 +2460,45 @@
                 "description": "Sync colors with hardware measures",
                 "enabled": true,
                 "name": "Hardware Sync"
+            },
+            {
+                "description": "Sync colors with hardware measures",
+                "enabled": true,
+                "name": "OpenRGB Hardware Sync Plugin"
             }
         ]
+    },
+    "ProfileManager": {
+        "exit_profile": {
+            "enabled": false,
+            "name": ""
+        },
+        "open_profile": {
+            "enabled": false,
+            "name": ""
+        },
+        "resume_profile": {
+            "enabled": false,
+            "name": ""
+        },
+        "service_shutdown_profile": {
+            "enabled": false,
+            "name": ""
+        },
+        "service_startup_profile": {
+            "enabled": false,
+            "name": ""
+        },
+        "suspend_profile": {
+            "enabled": false,
+            "name": ""
+        }
+    },
+    "Server": {
+        "all_controllers": false,
+        "default_host": "127.0.0.1",
+        "default_port": 6742,
+        "legacy_workaround": false
     },
     "Theme": {
         "theme": "Dark"
