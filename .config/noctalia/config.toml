@@ -19,7 +19,7 @@ order = [ "full-size" ]
         accordion = false
         accordion_direction = "end"
         enabled = true
-        fill = "surface_variant"
+        fill = "surface_container"
         id = "g1"
         members = [ "volume", "keyboard_layout" ]
         opacity = 1.0
@@ -89,7 +89,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -116,7 +116,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -143,7 +143,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -170,7 +170,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -218,9 +218,6 @@ privacy = false
 [plugin_settings."samuelskovbakke/calculator-plus"]
 notify_on_copy = false
 
-[plugin_settings."setyvii/niri-rules-studio"]
-panel_placement = "attached"
-
 [plugins]
 enabled = [ "samuelskovbakke/calculator-plus" ]
 
@@ -248,7 +245,7 @@ settings_window_translucent = true
 
     [shell.launcher]
     auto_paste = "ctrl_v"
-    pinned = [ "zen-beta", "com.mitchellh.ghostty", "io.missioncenter.MissionCenter" ]
+    pinned = [ "zen-beta", "steam", "com.mitchellh.ghostty", "io.missioncenter.MissionCenter" ]
 
         [shell.launcher.providers.session]
         global = true
@@ -341,9 +338,6 @@ directory = "/home/samuel/Pictures/wallpapers"
 [widget.battery]
 display_mode = "graphic"
 
-[widget.calculator-plus]
-type = "samuelskovbakke/calculator-plus:calculator-plus"
-
 [widget.clock]
 format = "{:%H:%M %a, %b %d}"
 
@@ -361,7 +355,7 @@ hide_when_no_media = true
 [widget.tray]
 drawer = true
 drawer_item_size = 18.0
-pinned = [ "steam", "Vesktop" ]
+pinned = [ "steam", "Vesktop", "indicator-solaar" ]
 
 [widget.weather]
 show_condition = false
